@@ -37,7 +37,7 @@ DEFAULT_ALGORITHM = "sha256"
 SUPPORTED_ALGORITHMS = ["md5", "sha1", "sha256", "sha512"]
 MANIFEST_FILENAME = ".hashguard.json"
 DEFAULT_BUFFER_SIZE = 65536  # 64KB read buffer
-MAX_FILE_SIZE_MB = 2048  # 2GB max per file
+MAX_FILE_SIZE_MB = 8192  # 8GB max per file
 DEFAULT_IGNORE_PATTERNS = [
     "__pycache__",
     ".git",
